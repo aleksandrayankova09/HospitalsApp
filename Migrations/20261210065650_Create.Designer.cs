@@ -12,8 +12,8 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace Bolnitsa.Migrations
 {
     [DbContext(typeof(HospitalContext))]
-    [Migration("20261208074647_InitialCreate")]
-    partial class InitialCreate
+    [Migration("20261210065650_Create")]
+    partial class Create
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -38,15 +38,10 @@ namespace Bolnitsa.Migrations
                         .HasMaxLength(50)
                         .HasColumnType("nvarchar(50)");
 
-                    b.Property<int?>("PatientId")
-                        .HasColumnType("int");
-
                     b.Property<int>("Rooms")
                         .HasColumnType("int");
 
                     b.HasKey("Id");
-
-                    b.HasIndex("PatientId");
 
                     b.ToTable("Hospitals");
                 });
@@ -78,25 +73,18 @@ namespace Bolnitsa.Migrations
                     b.ToTable("Patients");
                 });
 
-            modelBuilder.Entity("Bolnitsa.Models.Hospital", b =>
-                {
-                    b.HasOne("Bolnitsa.Models.Patient", "Patient")
-                        .WithMany()
-                        .HasForeignKey("PatientId");
-
-                    b.Navigation("Patient");
-                });
-
             modelBuilder.Entity("Bolnitsa.Models.Patient", b =>
                 {
-                    b.HasOne("Bolnitsa.Models.Hospital", null)
-                        .WithMany("patients")
+                    b.HasOne("Bolnitsa.Models.Hospital", "Hospital")
+                        .WithMany("Patients")
                         .HasForeignKey("HospitalId");
+
+                    b.Navigation("Hospital");
                 });
 
             modelBuilder.Entity("Bolnitsa.Models.Hospital", b =>
                 {
-                    b.Navigation("patients");
+                    b.Navigation("Patients");
                 });
 #pragma warning restore 612, 618
         }

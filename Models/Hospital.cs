@@ -16,7 +16,6 @@ namespace Bolnitsa.Models
         [MaxLength(50)]
         public string Name { get;set; }
         public int Rooms { get; set; }
-        public Patient? Patient { get; set; } //pravim vruzkata
-        public List<Patient> patients { get; set; } = new();
+        public List<Patient> Patients { get; set; } = new();
     }
 }

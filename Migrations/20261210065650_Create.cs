@@ -5,7 +5,7 @@
 namespace Bolnitsa.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialCreate : Migration
+    public partial class Create : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -17,8 +17,7 @@ namespace Bolnitsa.Migrations
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
                     Name = table.Column<string>(type: "nvarchar(50)", maxLength: 50, nullable: false),
-                    Rooms = table.Column<int>(type: "int", nullable: false),
-                    PatientId = table.Column<int>(type: "int", nullable: true)
+                    Rooms = table.Column<int>(type: "int", nullable: false)
                 },
                 constraints: table =>
                 {
@@ -46,30 +45,14 @@ namespace Bolnitsa.Migrations
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_Hospitals_PatientId",
-                table: "Hospitals",
-                column: "PatientId");
-
-            migrationBuilder.CreateIndex(
                 name: "IX_Patients_HospitalId",
                 table: "Patients",
                 column: "HospitalId");
-
-            migrationBuilder.AddForeignKey(
-                name: "FK_Hospitals_Patients_PatientId",
-                table: "Hospitals",
-                column: "PatientId",
-                principalTable: "Patients",
-                principalColumn: "Id");
         }
 
         /// <inheritdoc />
         protected override void Down(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.DropForeignKey(
-                name: "FK_Hospitals_Patients_PatientId",
-                table: "Hospitals");
-
             migrationBuilder.DropTable(
                 name: "Patients");
 

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\aleksandra.yankova\\source\\repos\\Bolnitsa\\Bolnitsa.csproj": {}
+    "C:\\Users\\aleksandra.yankova\\Desktop\\HospitalsApp\\Bolnitsa.csproj": {}
   },
   "projects": {
-    "C:\\Users\\aleksandra.yankova\\source\\repos\\Bolnitsa\\Bolnitsa.csproj": {
+    "C:\\Users\\aleksandra.yankova\\Desktop\\HospitalsApp\\Bolnitsa.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\aleksandra.yankova\\source\\repos\\Bolnitsa\\Bolnitsa.csproj",
+        "projectUniqueName": "C:\\Users\\aleksandra.yankova\\Desktop\\HospitalsApp\\Bolnitsa.csproj",
         "projectName": "Bolnitsa",
-        "projectPath": "C:\\Users\\aleksandra.yankova\\source\\repos\\Bolnitsa\\Bolnitsa.csproj",
+        "projectPath": "C:\\Users\\aleksandra.yankova\\Desktop\\HospitalsApp\\Bolnitsa.csproj",
         "packagesPath": "C:\\Users\\aleksandra.yankova\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\aleksandra.yankova\\source\\repos\\Bolnitsa\\obj\\",
+        "outputPath": "C:\\Users\\aleksandra.yankova\\Desktop\\HospitalsApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

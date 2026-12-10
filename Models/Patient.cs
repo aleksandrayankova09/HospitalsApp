@@ -16,7 +16,6 @@ namespace Bolnitsa.Models
         [MaxLength(50)]
         public string Name { get; set; }
         public string Diagnose { get; set; }
-        public int HospitalsId {get;set;}
-        public Hospital Hospital { get; set; }.
+        public Hospital? Hospital { get; set; }
     }
 }
